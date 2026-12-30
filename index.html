@@ -1,0 +1,777 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f3">
+  <title>Rosa Azevedo Studio Hair | Mechas e loiros em Santo Antônio do Descoberto - GO</title>
+  <meta name="description" content="Agende sua avaliação com Rosa Azevedo, especialista em mechas, loiros iluminados, lisoterapia e saúde capilar na Vila Maria Auxiliadora, Santo Antônio do Descoberto - GO.">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;450;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Newsreader:ital,opsz,wght@0,60,400;0,60,500;1,60,400&amp;display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <style>
+    /* Sistema editorial. Estilos fundamentais independentes da carga do Tailwind. */
+    :root {
+      --paper: #f7f6f3;
+      --ink: #111;
+      --secondary: #5f5d59;
+      --line: #eaeaea;
+      --serif: 'Newsreader', Georgia, serif;
+      --sans: 'Geist', 'Helvetica Neue', Arial, sans-serif;
+      --mono: 'Geist Mono', monospace;
+      --header: 68px;
+      --edge: max(5.6vw, (100vw - 1360px) / 2);
+      --space: clamp(72px, 7.6vw, 128px);
+    }
+    *,*::before,*::after { box-sizing: border-box }
+    html { scroll-behavior: smooth; scroll-padding-top: var(--header) }
+    body { margin: 0; font: 400 16px/1.6 var(--sans); color: var(--ink); background: white; -webkit-font-smoothing: antialiased }
+    h1,h2,h3,p,figure { margin: 0 }
+    a { color: inherit; text-decoration: none }
+    button { font: inherit; color: inherit; background: none; padding: 0; border: 0; cursor: pointer }
+    button,a { -webkit-tap-highlight-color: transparent; touch-action: manipulation }
+    [hidden] { display: none !important }
+    :focus-visible { outline: 2px solid #956400; outline-offset: 4px }
+    ::selection { background: #fbf3db; color: var(--ink) }
+    img,svg { display: block }
+    img { width: 100%; height: 100%; object-fit: cover }
+    .wrap { margin-inline: auto; width: min(88.8%,1360px) }
+    main { padding-top: var(--header) }
+    .section { padding-block: var(--space) }
+    .ivory { background: var(--paper) }
+    .section-title { font: 400 clamp(40px,4.6vw,74px)/1.06 var(--serif); letter-spacing: -.04em; text-wrap: balance }
+    .section-title em, h1 em { font-weight: 400 }
+    .eyebrow { margin-bottom: 24px; font: 500 11px/1.4 var(--mono); letter-spacing: .13em; text-transform: uppercase; color: var(--secondary) }
+    .btn {
+      display: inline-flex; justify-content: center; align-items: center; gap: 10px;
+      min-height: 50px; padding: 14px 20px; background: var(--ink); color: white;
+      font-size: 14px; font-weight: 500; line-height: 1.4; border-radius: 5px;
+      text-align: center; transition: transform .2s;
+    }
+    .btn i,.social i { font-size: 18px }
+    .btn .ph-whatsapp-logo { font-size: 21px }
+    .outline-btn,.text-link {
+      display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+      position: relative; min-height: 44px; padding: 0; background: none; color: var(--ink);
+      font-weight: 500; font-size: 14px; border-radius: 0;
+    }
+    .outline-btn::after,.text-link::after {
+      content: ''; position: absolute; inset: auto 0 7px; height: 1px; background: currentColor;
+      transform-origin: left; transition: transform .25s;
+    }
+    .outline-btn i { font-size: 15px }
+    .btn:active,.round:active,.wa-float:active { transform: scale(.98) }
+
+    /* Assinatura e menu */
+    .site-header { position: fixed; inset: 0 0 auto; height: var(--header); z-index: 20; background: #fbfbfa; border-bottom: 1px solid var(--line) }
+    .bar { height: 100%; display: flex; align-items: center; justify-content: space-between }
+    .brand { display: inline-flex; flex-direction: column; gap: 5px; align-items: center; white-space: nowrap; padding-top: 5px }
+    .brand-name { font: 500 21px/1 var(--serif); letter-spacing: .025em; word-spacing: .11em }
+    .brand-sub { font: 500 9px/1 var(--sans); letter-spacing: .4em; padding-left: .4em }
+    .toggle { display: grid; place-content: center; gap: 5px; width: 44px; height: 44px; margin-right: -9px }
+    .toggle span { width: 24px; height: 1.5px; background: var(--ink); transition: transform .25s,opacity .25s }
+    .toggle[aria-expanded=true] span:first-child { transform: translateY(6.5px) rotate(45deg) }
+    .toggle[aria-expanded=true] span:nth-child(2) { opacity: 0 }
+    .toggle[aria-expanded=true] span:last-child { transform: translateY(-6.5px) rotate(-45deg) }
+    .nav {
+      position: absolute; inset: 100% 0 auto; display: flex; flex-direction: column;
+      background: #fbfbfa; padding: 10px var(--edge) 24px; border-bottom: 1px solid var(--line);
+      visibility: hidden; opacity: 0; transform: translateY(-6px); transition: opacity .2s, transform .2s;
+      max-height: calc(100dvh - var(--header)); overflow: auto;
+    }
+    .nav.open { visibility: visible; opacity: 1; transform: none }
+    .nav-link { position: relative; font-size: 16px; padding-block: 13px; color: var(--secondary) }
+    .nav-link[aria-current],.nav-link:hover { color: var(--ink) }
+    .nav .btn { margin-top: 16px }
+    .header-cta { display: none }
+
+    /* Capa em díptico e selo desenhado para o studio */
+    .hero { background: var(--paper); position: relative; display: grid; grid-template-columns: minmax(0,1fr) }
+    .hero-art { position: relative; height: clamp(224px,68vw,380px); background: #e9e1d7; touch-action: pan-y pinch-zoom }
+    .photo-frame { position: absolute; inset: 0; overflow: hidden }
+    .hero-photo { position: absolute; inset: 0; object-position: 50% 37%; opacity: 0; transition: opacity .7s }
+    .hero-photo.current { opacity: 1 }
+    .hero-photo:nth-child(2) { object-position: 55% 32% }
+    .hero-photo:nth-child(3) { object-position: 50% 20% }
+    .hero-photo,.portrait img,.detail img { filter: saturate(.72) sepia(.09) }
+    .hero-art::after,.portrait::after,.detail::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none; opacity: .04;
+      background: #c8a077 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+    .seal { position: absolute; z-index: 1; width: clamp(76px,21vw,100px); right: var(--edge); bottom: 0; transform: translateY(50%) rotate(-11deg); color: #25221f; pointer-events: none }
+    .seal text { font: 500 10px var(--sans); letter-spacing: .19em; fill: currentColor }
+    .photo-controls { position: absolute; display: flex; align-items: center; bottom: 17px; left: var(--edge); z-index: 1; background: #fbfbfa; border-radius: 4px }
+    .round { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; background: #1119; color: white; transition: transform .2s }
+    .round i { font-size: 18px }
+    .photo-controls .round { color: var(--ink); background: #fbfbfa; border-radius: 4px; width: 39px; height: 39px }
+    .photo-controls .next { order: 1 }
+    .ticks { display: flex; align-items: center; gap: 7px; margin-inline: 5px; font: 500 11px var(--mono) }
+    .ticks::before { content: ''; width: 26px; height: 1px; background: #aaa8a4; order: 1 }
+    .ticks span:last-child { order: 2 }
+    #photo-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+    .hero-copy { padding: 32px var(--edge) 44px }
+    .rating { display: flex; align-items: center; gap: 8px; font-size: 12px; line-height: 1.4 }
+    .rating strong { font-weight: 600; font-size: 14px }
+    .rating-label { color: var(--secondary) }
+    .stars { display: flex; gap: 2px; color: #956400; font-size: 13px }
+    h1 { font: 400 clamp(40px,11.8vw,70px)/1 var(--serif); letter-spacing: -.04em; margin: 25px 0 15px }
+    h1 span,h1 em { display: block }
+    .intro { font-size: 15px; color: var(--secondary); line-height: 1.65; max-width: 29em; text-wrap: balance }
+    .hero-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; margin-top: 24px }
+    .hero-actions .dark { width: 100%; padding-inline: 8px }
+    .hero-actions .outline-btn { align-self: center }
+    .hero-art[hidden] + .hero-copy { grid-column: 1/-1; margin: auto }
+
+    /* Serviços em dois pares alternados */
+    .section-heading { display: flex; align-items: center; gap: 32px; margin-bottom: clamp(30px,3.2vw,54px) }
+    .rule { flex: 1; display: flex; align-items: center; gap: 24px }
+    .rule::before { content: ''; flex: 1; height: 1px; background: var(--line) }
+    .rule svg { width: 28px; height: 28px }
+    .services { display: grid; gap: 14px }
+    .service {
+      display: flex; position: relative; overflow: hidden; background: #fff;
+      border: 1px solid var(--line); border-radius: 8px; transition: transform .2s;
+    }
+    .service-copy { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 26px 24px 19px }
+    .service-icon { width: 43px; height: 43px; margin-bottom: 21px; stroke: #262421; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; fill: none; overflow: visible }
+    .service-icon ellipse { fill: #fbf3db; stroke: none }
+    .service:nth-child(2) ellipse { fill: #edf3ec }
+    .service:nth-child(3) ellipse { fill: #fdebec }
+    .service:nth-child(4) ellipse { fill: #e1f3fe }
+    .service h3 { font: 400 clamp(29px,2.35vw,40px)/1.1 var(--serif); letter-spacing: -.03em; text-wrap: balance }
+    .service p { margin: 9px 0 18px; max-width: 34ch; color: var(--secondary); font-size: 15px }
+    .service .text-link { margin-top: auto }
+    .detail { flex: 0 0 30%; position: relative; background: var(--paper) }
+    .detail img,.portrait img,.gallery-item img { position: absolute; inset: 0 }
+    .detail img { object-position: 60% center }
+    .service:first-child .detail img { object-position: 29% center }
+
+    /* Especialista e visita */
+    .split { display: grid; align-items: center; gap: 42px }
+    .portrait { position: relative; aspect-ratio: 1/1.04; background: #e8e0d9 }
+    .bio,.visit { max-width: 550px }
+    .bio p { margin-top: 20px; line-height: 1.75; color: var(--secondary); text-wrap: pretty }
+    .bio b { font-weight: 500; color: var(--ink) }
+    .bio .btn,.visit .btn { margin-top: 32px }
+    .visit-list { margin-top: 32px; display: grid; gap: 22px; font-size: 16px; color: var(--secondary) }
+    .visit-list > * { display: flex; gap: 14px; font-style: normal }
+    .visit-list i { margin-top: 3px; font-size: 20px; color: var(--ink) }
+    .map { width: 100%; height: 340px; border: 1px solid var(--line); background: #eaeaea; filter: saturate(.42) }
+
+    /* Galeria e diálogo nativo */
+    #galeria .section-heading { display: block }
+    .gallery { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px }
+    .gallery-item { background: var(--paper); position: relative; overflow: hidden; aspect-ratio: 4/5 }
+    .gallery-item img { transition: transform .6s cubic-bezier(.16,1,.3,1); filter: saturate(.9) }
+    .gallery-item::after {
+      content: '+'; position: absolute; inset: 0; display: grid; place-items: center; opacity: 0;
+      background: #1113; color: white; font: 300 36px var(--sans); transition: opacity .25s;
+    }
+    .gallery-item:focus-visible::after { opacity: 1 }
+    .gallery-note { margin-top: 12px; color: var(--secondary); font-size: 14px; text-wrap: balance }
+    .gallery-foot { text-align: center; margin-top: 30px }
+    .gallery-foot i { font-size: 19px }
+    .viewer { background: transparent; color: white; max-width: 100%; max-height: 100%; border: 0; margin: auto; padding: 0 }
+    .viewer::backdrop { background: #161310f2 }
+    .viewer img { width: min(92vw,720px); height: min(72dvh,calc(100dvh - 150px)); object-fit: contain }
+    .viewer :focus-visible { outline: 2px solid white; outline-offset: -5px }
+    .viewer-bar { display: flex; align-items: center; justify-content: center; gap: 24px; padding: 16px 0; font: 14px var(--mono) }
+    .close-view { margin: 0 0 12px auto }
+    body:has(.viewer[open]) { overflow: hidden }
+    .unavailable { display: grid; place-items: center; padding: 12px; font-size: 14px; color: var(--secondary) }
+
+    /* Rodapé */
+    footer { background: #fbfbfa; border-top: 1px solid var(--line); padding: 55px 0 32px; text-align: center }
+    .foot-row,.quick-links { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 26px }
+    .foot-row { flex-direction: column; font-size: 14px }
+    .quick-links { gap: 12px 24px; color: var(--secondary) }
+    .social { display: inline-flex; gap: 10px; align-items: center }
+    footer a:hover { color: #956400 }
+    .copyright { margin-top: 38px; padding: 24px 30px 0; border-top: 1px solid var(--line); color: #686763; font-size: 12px }
+    .wa-float {
+      position: fixed; bottom: max(18px,env(safe-area-inset-bottom)); right: 16px; z-index: 12;
+      width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%;
+      font-size: 27px; color: white; background: #111; border: 1px solid var(--line);
+      transition: transform .2s,opacity .2s;
+    }
+
+    @media (max-width: 599px) {
+      .wa-float.obstructs { visibility: hidden; opacity: 0 }
+      .rule { display: none }
+      .hero-copy { padding-top: 41px }
+      .detail { flex-basis: 28% }
+    }
+    @media (max-width: 374px) {
+      .hero-actions .btn,.gallery-foot .btn { font-size: 12px }
+      .detail { display: none }
+      .rating { gap: 5px }
+      .rating-label { font-size: 11px }
+      .service-copy { padding: 24px }
+    }
+    @media (min-width: 600px) {
+      .hero-actions { flex-direction: row; align-items: center; gap: 24px }
+      .hero-actions .dark { width: auto; padding-inline: 18px }
+      .hero-copy { padding-block: 48px 64px }
+      .wa-float { bottom: 26px; right: 26px; width: 54px; height: 54px; font-size: 30px }
+      .gallery { grid-template-columns: repeat(3,1fr); gap: 18px }
+      .gallery-item { aspect-ratio: 1/1.1 }
+      .service-copy { padding: 32px 32px 24px }
+      .detail { flex-basis: 35% }
+      .services { grid-template-columns: repeat(2,1fr); gap: 18px }
+    }
+    @media (min-width: 600px) and (max-width: 899px) {
+      .detail { display: none }
+      .hero-art { height: 42vw }
+      .hero-art img { object-position: 50% 32% }
+      h1 span:nth-child(2),h1 em { display: inline }
+      h1 { font-size: 9vw }
+      .intro { max-width: 36em }
+    }
+    @media (min-width: 900px) {
+      :root { --header: clamp(80px,6.1vw,94px) }
+      .brand-name { font-size: clamp(22px,1.86vw,29px) }
+      .brand-sub { font-size: 10px; letter-spacing: .45em }
+      .toggle,.nav .btn { display: none }
+      .nav { position: static; visibility: visible; opacity: 1; padding: 0; transform: none; flex-direction: row; gap: clamp(16px,2.4vw,44px); border: none; overflow: visible }
+      .nav-link { font-size: clamp(13px,1.05vw,16px); font-weight: 450; padding-block: 9px }
+      .nav-link::after { content: ''; height: 1px; background: currentColor; position: absolute; inset: auto 0 5px; transform: scaleX(0); transition: transform .25s }
+      .nav-link[aria-current]::after,.nav-link:hover::after { transform: scaleX(1) }
+      .header-cta { display: inline-flex; padding: 11px 18px; min-height: 44px; gap: 18px }
+      .header-cta i { font-size: 16px }
+      .hero { grid-template-columns: 51% 49%; min-height: clamp(585px,47vw,800px) }
+      .hero-art { grid-area: 1/2; height: auto }
+      .hero-photo { object-position: 73% 43% }
+      .hero-copy { grid-area: 1/1; align-self: center; padding: clamp(64px,5.6vw,96px) 2vw clamp(64px,5.6vw,96px) var(--edge) }
+      .hero-photo:first-child { transform: scale(1.13); transform-origin: right center }
+      .seal { width: clamp(100px,9vw,148px); top: 43%; left: 0; bottom: auto; transform: translate(-50%,-50%) rotate(-12deg) }
+      .rating { gap: 10px; font-size: 14px }
+      .rating strong { font-size: 15px }
+      .stars { font-size: 15px }
+      h1 { font-size: clamp(56px,6.18vw,98px); margin: clamp(32px,2.8vw,47px) 0 20px; line-height: .99 }
+      .intro { max-width: min(36vw,27em); font-size: clamp(16px,1.22vw,19px) }
+      .hero-actions { margin-top: clamp(30px,2.6vw,46px); gap: clamp(20px,2.1vw,38px) }
+      .hero-actions .btn { font-size: clamp(13px,1.04vw,16px) }
+      .hero-actions .dark { min-height: 54px; padding-inline: clamp(15px,1.6vw,30px) }
+      .photo-controls { bottom: 5.5%; left: 5.8% }
+      .photo-controls .round { width: 44px; height: 44px }
+      .ticks { gap: 10px; font-size: 12px; margin-inline: 10px }
+      .ticks::before { width: 38px }
+      .split { grid-template-columns: 1fr 1fr; gap: 9% }
+      .bio { padding-right: 4% }
+      .bio p { font-size: 17px }
+      .map { height: 100%; min-height: 415px }
+      #localizacao .split { grid-template-columns: 39% 1fr; gap: 7% }
+      .services { grid-template-columns: repeat(12,minmax(0,1fr)) }
+      .service { grid-column: span 5 }
+      .service:first-child,.service:last-child { grid-column: span 7 }
+      .service-copy { padding: clamp(28px,2.7vw,40px) clamp(24px,2.5vw,40px) 25px }
+      .detail { flex-basis: 37% }
+      .service-icon { margin-bottom: 30px; width: 50px; height: 50px }
+      #galeria .section-heading { display: flex; align-items: end; justify-content: space-between }
+      .gallery-note { max-width: 30ch; margin-bottom: 8px; text-align: right }
+      .gallery-foot { margin-top: 42px }
+    }
+    @media (min-width: 900px) and (max-width: 1099px) {
+      .hero-actions { flex-direction: column; align-items: flex-start; gap: 8px }
+      .hero-actions .outline-btn { align-self: flex-start }
+    }
+    @media (min-width: 1050px) {
+      .foot-row { flex-direction: row; justify-content: space-between }
+    }
+    @media (hover:hover) {
+      .dark:hover,.wa-float:hover { background: #333 }
+      .outline-btn:hover::after,.text-link:hover::after { transform: scaleX(.48) }
+      .round:hover { background: #f7f6f3; color: var(--ink) }
+      .photo-controls .round:hover { background: #eaeaea }
+      .service:hover { transform: translateY(-2px); box-shadow: 0 2px 8px rgba(0,0,0,.04) }
+      .gallery-item:hover img { transform: scale(1.045) }
+      .gallery-item:enabled:hover::after { opacity: 1 }
+    }
+    @media (prefers-reduced-motion:no-preference) {
+      .waiting { opacity: 0; transform: translateY(12px) }
+      .enter { animation: appear 600ms cubic-bezier(.16,1,.3,1) backwards; animation-delay: calc(var(--index,0) * 80ms) }
+      @keyframes appear { from { opacity: 0; transform: translateY(12px) } to { opacity: 1; transform: none } }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      html { scroll-behavior: auto }
+      *,*::before,*::after { animation: none !important; transition: none !important }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#inicio" aria-label="Rosa Azevedo Studio Hair, início">
+        <span class="brand-name">ROSA AZEVEDO</span>
+        <span class="brand-sub">STUDIO HAIR</span>
+      </a>
+      <button class="toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="nav" aria-label="Navegação principal">
+        <a class="nav-link" href="#inicio">Início</a>
+        <a class="nav-link" href="#especialidades">Especialidades</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#galeria">Galeria</a>
+        <a class="nav-link" href="#localizacao">Localização</a>
+        <a class="btn dark" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer">
+          Agendar Horário<i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+        </a>
+      </nav>
+      <a class="btn dark header-cta" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer">
+          Agendar Horário<i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Capa. Fotografias ilustrativas do Unsplash, sem avanço automático. -->
+    <section id="inicio" class="hero" aria-labelledby="titulo">
+      <div class="hero-art reveal">
+        <div class="photo-frame">
+        <img class="hero-photo current" src="https://images.unsplash.com/photo-1683430431700-5d6a11b142b9?auto=format&amp;fit=crop&amp;w=1800&amp;q=86"
+          srcset="https://images.unsplash.com/photo-1683430431700-5d6a11b142b9?auto=format&amp;w=900&amp;q=84 900w, https://images.unsplash.com/photo-1683430431700-5d6a11b142b9?auto=format&amp;w=1800&amp;q=86 1800w"
+          sizes="(min-width: 900px) 49vw, 100vw" fetchpriority="high" alt="Modelo de perfil com mechas douradas e ondas longas">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1516018648631-0a79b7ea609c?auto=format&amp;w=1600&amp;q=85" fetchpriority="low" alt="Loiro claro com raiz natural e movimento" aria-hidden="true">
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1683430433709-d64706dc952f?auto=format&amp;w=1600&amp;q=85" fetchpriority="low" alt="Cabelo com ondas volumosas e reflexos dourados" aria-hidden="true">
+        </div>
+        <!-- Selo vetorial com perfil e mechas em traço contínuo. -->
+        <svg class="seal" aria-hidden="true" viewBox="0 0 128 128">
+          <defs>
+            <path id="seal-top" d="M16 64a48 48 0 0 1 96 0"/>
+            <path id="seal-base" d="M10 64a54 54 0 0 0 108 0"/>
+          </defs>
+          <circle cx="64" cy="64" r="64" fill="#f7f6f3"/>
+          <text text-anchor="middle"><textPath href="#seal-top" startOffset="50%">ROSA AZEVEDO</textPath></text>
+          <text text-anchor="middle"><textPath href="#seal-base" startOffset="50%">STUDIO HAIR</textPath></text>
+          <path fill="currentColor" d="M12 58q0 6 6 6-6 0-6 6 0-6-6-6 6 0 6-6m104 0q0 6 6 6-6 0-6 6 0-6-6-6 6 0 6-6"/>
+          <g fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M44 94c10-3 17-13 11-17-2-1-9 1-9-3 0-2 1-3-1-4l-1-2 3-2-4-.6c2-5-6-2-3-6l6-8c1-9 5-15 14-17 12-4 24 1 28 14 4 13-6 23 5 35"/>
+            <path d="M48 46c10 0 20-5 21-11 0 16-14 25-7 41 4 10 16 16 26 13-14-2-18-11-17-23 2-11 9-17 1-29"/>
+            <path d="M78 39c14 16-11 34 10 45M65 86q-3 8-10 10m-8-41q2 2 6-1"/>
+          </g>
+        </svg>
+        <div class="photo-controls" role="group" aria-label="Fotos em destaque" hidden>
+          <button class="round prev" type="button" aria-label="Foto anterior"><i class="ph-bold ph-arrow-left" aria-hidden="true"></i></button>
+          <button class="round next" type="button" aria-label="Próxima foto"><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></button>
+          <span class="ticks" aria-hidden="true"></span>
+          <span class="sr-only" aria-live="polite" id="photo-status"></span>
+        </div>
+      </div>
+      <div class="hero-copy reveal">
+        <div class="rating" aria-label="Avaliação no Google de 5,0 estrelas">
+          <span class="stars" aria-hidden="true"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i></span>
+          <strong>5,0</strong>
+          <span class="rating-label">Avaliação no Google</span>
+        </div>
+        <h1 id="titulo"><span>Realce a beleza</span> <span>e a saúde dos</span> <em>seus fios.</em></h1>
+        <p class="intro">Especialista em Mechas, Loiros Perfeitos e Lisoterapia, com atendimento personalizado em Santo Antônio do Descoberto - GO.</p>
+        <div class="hero-actions">
+          <a class="btn dark" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer">
+            <i class="ph-bold ph-whatsapp-logo" aria-hidden="true"></i>Agendar Avaliação pelo WhatsApp
+          </a>
+          <a class="btn outline-btn" href="#especialidades">Conhecer Serviços<i class="ph-bold ph-arrow-down" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="especialidades" aria-labelledby="servicos-titulo">
+      <div class="section-heading reveal">
+        <h2 class="section-title" id="servicos-titulo">Nossas <em>especialidades</em></h2>
+        <span class="rule" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M16 0v32M0 16h32M5 5l22 22M5 27 27 5"/>
+          </svg>
+        </span>
+      </div>
+      <div class="services grid">
+        <article class="service">
+          <div class="service-copy">
+            <svg class="service-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <ellipse cx="44" cy="38" rx="27" ry="26"/>
+              <path d="M10 57C5 37 26 37 26 12M18 60C12 44 33 39 32 19M29 59C23 46 39 40 39 29M40 57C36 49 45 45 46 40"/>
+              <path d="M47 5c0 10 3 14 11 15-8 1-11 5-11 15-1-10-4-14-12-15 8-1 11-5 12-15ZM13 11c0 5 2 8 6 8-4 1-6 3-6 9-1-6-2-8-7-9 5 0 6-3 7-8Z"/>
+            </svg>
+            <h3>Mechas &amp; Loiro Iluminado</h3>
+            <p>Técnicas personalizadas com proteção e brilho.</p>
+            <a class="text-link mt-auto" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="Agendar Mechas &amp; Loiro Iluminado pelo WhatsApp">
+              Agendar <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="detail">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1638064432648-bc2f9a91b06b?auto=format&amp;w=640&amp;q=84" alt="">
+          </div>
+        </article>
+        <article class="service">
+          <div class="service-copy">
+            <svg class="service-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <ellipse cx="44" cy="38" rx="27" ry="26"/>
+              <path d="M5 45C30 37 12 8 43 6M8 52C36 42 18 12 50 9M13 57C41 45 24 17 55 13M21 59C46 47 30 23 58 19M32 58C51 46 36 29 59 26M45 56C54 48 44 36 58 33"/>
+            </svg>
+            <h3>Lisoterapia Capilar</h3>
+            <p>Alinhamento saudável, leveza e redução de frizz.</p>
+            <a class="text-link mt-auto" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="Agendar Lisoterapia Capilar pelo WhatsApp">
+              Agendar <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+        <article class="service">
+          <div class="service-copy">
+            <svg class="service-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <ellipse cx="44" cy="38" rx="27" ry="26"/>
+              <path d="M33 4C28 15 15 26 15 37a17 17 0 0 0 17 18M36 10c6 9 12 16 13 22M21 36c-1 6 2 10 7 12"/>
+              <path d="M33 59c0-14 8-22 24-23-2 15-8 21-20 20M33 59l16-16M10 7v13M4 13.5h12"/>
+            </svg>
+            <h3>Tratamentos &amp; Cronograma Capilar</h3>
+            <p>Reconstrução, nutrição e hidratação profunda.</p>
+            <a class="text-link mt-auto" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="Agendar Tratamentos &amp; Cronograma Capilar pelo WhatsApp">
+              Agendar <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
+        <article class="service">
+          <div class="service-copy">
+            <svg class="service-icon" viewBox="0 0 64 64" aria-hidden="true">
+              <ellipse cx="44" cy="38" rx="27" ry="26"/>
+              <circle cx="14" cy="48" r="8"/><circle cx="45" cy="48" r="8"/>
+              <path d="M19 42 49 6c3 9-6 18-13 25l-15 14M40 42 9 6c-2 8 6 17 13 24m9 9 6 6M51 53q1 6 8 5"/>
+              <circle cx="29.5" cy="34" r="1.3"/>
+            </svg>
+            <h3>Corte &amp; Visagismo</h3>
+            <p>Cortes estratégicos e consultoria para valorizar seu rosto.</p>
+            <a class="text-link mt-auto" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="Agendar Corte &amp; Visagismo pelo WhatsApp">
+              Agendar <i class="ph-bold ph-arrow-up-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="detail">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1711274094763-ff442e4719ef?auto=format&amp;w=640&amp;q=84" alt="">
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section ivory" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="wrap split grid items-center gap-10 min-[900px]:grid-cols-2">
+        <figure class="portrait reveal">
+          <!-- [INSERIR FOTO DA ROSA AQUI] Troque o src e o alt. A imagem atual mostra um procedimento. -->
+          <img loading="lazy" src="https://images.unsplash.com/photo-1722935408489-2bf93349c8cb?auto=format&amp;w=1100&amp;q=84" alt="Detalhe de uma finalização com modelador de cachos">
+        </figure>
+        <div class="bio reveal">
+          <div class="eyebrow">Sobre a especialista</div>
+          <h2 class="section-title" id="sobre-titulo">Rosa <em>Azevedo</em></h2>
+          <p>Minha paixão é transformar cabelos e ver a autoestima de cada mulher crescer quando ela se olha no espelho.</p>
+          <p>Sou <b>especialista em Mechas, Loiros Iluminados, Lisoterapia e Saúde Capilar</b> e <b>Embaixadora Técnica Garden Hair</b>.</p>
+          <p>Antes de escolher a técnica, quero saber como você cuida do cabelo e o que gostaria de mudar. Avalio a saúde dos fios para planejar com você a cor, o corte e os cuidados em casa.</p>
+          <a class="btn dark" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer">
+            <i class="ph-bold ph-whatsapp-logo" aria-hidden="true"></i>Agendar com a Rosa
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="galeria" aria-labelledby="galeria-titulo">
+      <div class="section-heading reveal">
+        <h2 class="section-title" id="galeria-titulo">Galeria de <em>transformações</em></h2>
+        <!-- Remova este aviso quando substituir as seis imagens por trabalhos reais. -->
+        <p class="gallery-note">Fotos ilustrativas. Veja os resultados da Rosa no Instagram.</p>
+      </div>
+      <div class="gallery grid grid-cols-2 gap-2.5 min-[600px]:grid-cols-3 min-[600px]:gap-[18px]">
+        <!-- @rosaazevedohair | Troque o src e o alt de cada foto. A ampliação usa a mesma imagem. -->
+        <!-- Foto 01 -->
+        <button type="button" class="gallery-item relative overflow-hidden" aria-haspopup="dialog">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1605980625458-21e4d9c29c4c?auto=format&amp;w=1000&amp;q=82" alt="Mechas em tons frios e ondas definidas">
+        </button>
+        <!-- Foto 02 -->
+        <button type="button" class="gallery-item relative overflow-hidden" aria-haspopup="dialog">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1554519934-e32b1629d9ee?auto=format&amp;w=1000&amp;q=82" alt="Loiro claro com acabamento liso">
+        </button>
+        <!-- Foto 03 -->
+        <button type="button" class="gallery-item relative overflow-hidden" aria-haspopup="dialog">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1638064432604-8da1fc75de09?auto=format&amp;w=1000&amp;q=82" alt="Reflexos em tom de mel no cabelo ondulado">
+        </button>
+        <!-- Foto 04 -->
+        <button type="button" class="gallery-item relative overflow-hidden" aria-haspopup="dialog">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1573651235591-221193be5229?auto=format&amp;w=1000&amp;q=82" alt="Cabelo castanho longo com pontas alinhadas">
+        </button>
+        <!-- Foto 05 -->
+        <button type="button" class="gallery-item relative overflow-hidden" aria-haspopup="dialog">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1785456283212-338f5bc44d50?auto=format&amp;w=1000&amp;q=82" alt="Duas tonalidades de loiro em ondas suaves">
+        </button>
+        <!-- Foto 06 -->
+        <button type="button" class="gallery-item relative overflow-hidden" aria-haspopup="dialog">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1605980625600-88b46abafa8d?auto=format&amp;w=1000&amp;q=82" alt="Loiro perolado com raiz esfumada">
+        </button>
+      </div>
+      <div class="gallery-foot text-center mt-8">
+        <a class="btn outline-btn" href="https://www.instagram.com/rosaazevedohair/" target="_blank" rel="noopener noreferrer">
+          <i class="ph-bold ph-instagram-logo" aria-hidden="true"></i>Ver mais resultados no Instagram
+        </a>
+      </div>
+    </section>
+
+    <dialog class="viewer" aria-label="Foto ampliada">
+      <button class="round close-view" type="button" aria-label="Fechar galeria" autofocus><i class="ph-bold ph-x" aria-hidden="true"></i></button>
+      <img alt="">
+      <div class="viewer-bar">
+        <button class="round prev" type="button" aria-label="Foto anterior"><i class="ph-bold ph-arrow-left" aria-hidden="true"></i></button>
+        <span aria-live="polite"></span>
+        <button class="round next" type="button" aria-label="Próxima foto"><i class="ph-bold ph-arrow-right" aria-hidden="true"></i></button>
+      </div>
+    </dialog>
+
+    <section id="localizacao" class="section ivory" aria-labelledby="visita-titulo">
+      <div class="wrap split grid items-center gap-10 min-[900px]:grid-cols-2">
+        <div class="visit reveal">
+          <div class="eyebrow">Visite o studio</div>
+          <h2 id="visita-titulo" class="section-title">Localização e<br><em>atendimento</em></h2>
+          <div class="visit-list">
+            <address>
+              <i class="ph-bold ph-map-pin" aria-hidden="true"></i>
+              <span>Vila Maria Auxiliadora,<br>Santo Antônio do Descoberto - GO,<br>CEP 72900-000</span>
+            </address>
+            <!-- Horários de atendimento editáveis -->
+            <div><i class="ph-bold ph-clock" aria-hidden="true"></i><span>Terça a Sábado: 09h às 19h</span></div>
+            <a href="tel:+5561991105355" class="hover:underline underline-offset-4"><i class="ph-bold ph-phone" aria-hidden="true"></i>(61) 99110-5355</a>
+          </div>
+          <a class="btn dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Vila%20Maria%20Auxiliadora%2C%20Santo%20Ant%C3%B4nio%20do%20Descoberto%20-%20GO%2C%20CEP%2072900-000%2C%20Brasil" target="_blank" rel="noopener noreferrer">
+            <i class="ph-bold ph-navigation-arrow" aria-hidden="true"></i>Traçar Rota no Google Maps
+          </a>
+        </div>
+        <!-- O mapa e a rota indicam o bairro informado. -->
+        <iframe class="map reveal" title="Mapa de Vila Maria Auxiliadora, Santo Antônio do Descoberto - GO" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Vila%20Maria%20Auxiliadora%2C%20Santo%20Ant%C3%B4nio%20do%20Descoberto%20-%20GO%2C%20CEP%2072900-000%2C%20Brasil&amp;hl=pt-BR&amp;z=15&amp;output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-row">
+        <a class="brand" href="#inicio" aria-label="Rosa Azevedo Studio Hair, início">
+          <span class="brand-name">ROSA AZEVEDO</span>
+          <span class="brand-sub">STUDIO HAIR</span>
+        </a>
+        <nav class="quick-links" aria-label="Links rápidos">
+          <a href="#inicio">Início</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#localizacao">Localização</a>
+        </nav>
+        <a class="social" href="https://www.instagram.com/rosaazevedohair/" target="_blank" rel="noopener noreferrer">
+          <i class="ph-bold ph-instagram-logo" aria-hidden="true"></i>@rosaazevedohair
+        </a>
+      </div>
+      <p class="copyright">© <span id="year"></span> Rosa Azevedo Studio Hair. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/5561991105355?text=Ol%C3%A1%2C%20Rosa!%20Vim%20pelo%20site%20e%20gostaria%20de%20fazer%20uma%20avalia%C3%A7%C3%A3o%20e%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener noreferrer" aria-label="Falar com Rosa pelo WhatsApp">
+    <i class="ph-bold ph-whatsapp-logo" aria-hidden="true"></i>
+  </a>
+
+  <script>
+    'use strict';
+    const $ = selector => document.querySelector(selector);
+    const all = selector => Array.from(document.querySelectorAll(selector));
+    $('#year').textContent = new Date().getFullYear();
+
+    // Menu móvel e indicação da seção atual.
+    const header = $('.site-header');
+    const toggle = $('.toggle');
+    const menu = $('#menu');
+    const links = all('.nav-link');
+    const sections = links.map(link => $(link.hash));
+    const floating = $('.wa-float');
+    const actions = $('.hero-actions');
+
+    function setMenu(open) {
+      menu.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    }
+    toggle.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+    document.addEventListener('click', event => {
+      if (!toggle.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener('focusin', event => {
+      if (!header.contains(event.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.classList.contains('open')) {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+    matchMedia('(min-width: 900px)').addEventListener('change', () => setMenu(false));
+
+    // A seção que cruza a faixa abaixo do menu fica ativa.
+    let sectionObserver, buttonObserver;
+    function highlight(section) {
+      links.forEach(link => link.removeAttribute('aria-current'));
+      links[sections.indexOf(section)].setAttribute('aria-current', 'location');
+    }
+    function observeLayout() {
+      sectionObserver?.disconnect();
+      buttonObserver?.disconnect();
+      const top = Math.min(header.offsetHeight + 48, Math.max(0, innerHeight - 4));
+      const bottom = Math.max(0, innerHeight - top - 4);
+      sectionObserver = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          highlight(entry.target);
+        }
+      }, {rootMargin: '-' + top + 'px 0px -' + bottom + 'px 0px'});
+      sections.forEach(section => sectionObserver.observe(section));
+
+      // O atalho do WhatsApp nunca deve tapar os botões principais no celular.
+      const area = floating.getBoundingClientRect();
+      buttonObserver = new IntersectionObserver(([entry]) => {
+        floating.classList.toggle('obstructs', entry.isIntersecting);
+      }, {rootMargin: Math.round(-area.top) + 'px 0px ' + Math.round(area.bottom - innerHeight) + 'px 0px'});
+      buttonObserver.observe(actions);
+    }
+    if ('IntersectionObserver' in window) {
+      observeLayout();
+      window.addEventListener('resize', observeLayout);
+      // Em monitores altos, o fim da página pode chegar antes da faixa de navegação.
+      new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) highlight(sections.at(-1));
+      }, {threshold: 1}).observe($('footer'));
+    }
+
+    // Entrada em sequência, sem esconder a página se o JavaScript não carregar.
+    if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      const observer = new IntersectionObserver(entries => {
+        for (const {target, isIntersecting} of entries) {
+          if (!isIntersecting) continue;
+          observer.unobserve(target);
+          target.classList.remove('waiting');
+          target.classList.add('enter');
+        }
+      }, {rootMargin: '0px 0px 32px 0px'});
+      all('.reveal, .service, .gallery-item').forEach(element => {
+        if (element.matches('.service, .gallery-item')) {
+          element.style.setProperty('--index', Array.from(element.parentElement.children).indexOf(element));
+        }
+        element.classList.add('waiting');
+        observer.observe(element);
+      });
+    }
+
+    // Botões, setas do teclado e gesto horizontal para as duas sequências de fotos.
+    function bindNavigation(container, move) {
+      container.querySelector('.prev').addEventListener('click', () => move(-1));
+      container.querySelector('.next').addEventListener('click', () => move(1));
+      container.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') move(-1);
+        if (event.key === 'ArrowRight') move(1);
+      });
+      let start;
+      container.addEventListener('touchstart', event => {
+        start = event.touches.length === 1 ? event.touches[0] : null;
+      }, { passive: true });
+      container.addEventListener('touchend', event => {
+        if (!start) return;
+        const end = event.changedTouches[0];
+        const dx = end.clientX - start.clientX;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(end.clientY - start.clientY)) move(dx < 0 ? 1 : -1);
+        start = null;
+      }, { passive: true });
+    }
+
+    all('.detail img').forEach(photo => {
+      const hide = () => { photo.parentElement.hidden = true; };
+      photo.addEventListener('error', hide);
+      if (photo.complete && !photo.naturalWidth) hide();
+    });
+
+    const cover = $('.hero-art');
+    const slides = all('.hero-photo');
+    const controls = $('.photo-controls');
+    let featured = slides[0];
+    function showFeatured(step = 0) {
+      const photos = slides.filter(photo => photo.naturalWidth > 0);
+      controls.hidden = photos.length < 2;
+      if (!photos.length) {
+        cover.hidden = slides.every(photo => photo.complete);
+        return;
+      }
+      const index = (Math.max(0, photos.indexOf(featured)) + step + photos.length) % photos.length;
+      featured = photos[index];
+      slides.forEach(photo => {
+        photo.classList.toggle('current', photo === featured);
+        photo.setAttribute('aria-hidden', String(photo !== featured));
+      });
+      $('.ticks').replaceChildren(...[index + 1, photos.length].map(number => {
+        const count = document.createElement('span');
+        count.textContent = String(number).padStart(2, '0');
+        return count;
+      }));
+      $('#photo-status').textContent = (index + 1) + ' de ' + photos.length + '. ' + featured.alt;
+    }
+    slides.forEach(photo => {
+      const refresh = () => { if (slides[0].complete) showFeatured(); };
+      photo.addEventListener('load', refresh);
+      photo.addEventListener('error', refresh);
+    });
+    if (slides[0].complete) showFeatured();
+    bindNavigation(cover, showFeatured);
+
+    // Galeria ampliada. O diálogo nativo gerencia foco, Escape e retorno ao botão.
+    const viewer = $('.viewer');
+    const large = viewer.querySelector('img');
+    const gallery = all('.gallery-item');
+    let selected;
+    function showPhoto(step = 0) {
+      const items = gallery.filter(item => !item.disabled);
+      if (!items.length) return viewer.close();
+      const index = (Math.max(0, items.indexOf(selected)) + step + items.length) % items.length;
+      selected = items[index];
+      const photo = selected.querySelector('img');
+      large.src = photo.src;
+      large.alt = photo.alt;
+      viewer.querySelector('span').textContent = (index + 1) + ' / ' + items.length;
+      viewer.querySelectorAll('.viewer-bar button').forEach(btn => btn.hidden = items.length === 1);
+    }
+    gallery.forEach(item => {
+      const photo = item.querySelector('img');
+      item.setAttribute('aria-label', 'Ampliar foto de ' + photo.alt.toLowerCase());
+      item.addEventListener('click', () => {
+        selected = item;
+        showPhoto();
+        viewer.showModal();
+      });
+    });
+    $('.close-view').addEventListener('click', () => viewer.close());
+    viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
+    bindNavigation(viewer, showPhoto);
+
+    // Não ofereça ampliação de imagens indisponíveis. Preserve o acesso ao Instagram.
+    all('.gallery-item img, .portrait img').forEach(photo => {
+      function unavailable() {
+        const frame = photo.parentElement;
+        if (!frame) return;
+        if (frame.classList.contains('portrait')) {
+          frame.hidden = true;
+          $('.bio').style.gridColumn = '1 / -1';
+          return;
+        }
+        frame.disabled = true;
+        frame.classList.add('unavailable');
+        frame.removeAttribute('aria-label');
+        frame.textContent = 'Foto indisponível';
+        if (viewer.open && selected === frame) showPhoto();
+      }
+      photo.addEventListener('error', unavailable);
+      if (photo.complete && !photo.naturalWidth) unavailable();
+    });
+  </script>
+</body>
+</html>
+
